@@ -1,0 +1,103 @@
+/* Seller Premium Design System */
+@import url('global-premium.css');
+
+:root {
+    --seller-sidebar-w: 240px;
+    --seller-accent: #6366f1;
+}
+
+body.seller-body {
+    background: #f8fafc;
+}
+
+/* Sidebar Seller */
+.seller-sidebar {
+    width: var(--seller-sidebar-w);
+    height: 100vh;
+    background: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1050;
+    padding: 1.5rem 1rem;
+    border-right: 1px solid var(--p-border);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.seller-link-premium {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.875rem 1.25rem;
+    color: var(--p-text-muted);
+    text-decoration: none !important;
+    border-radius: var(--p-radius-sm);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.seller-link-premium:hover {
+    background: #f1f5f9;
+    color: var(--p-primary);
+}
+
+.seller-link-premium.active {
+    background: var(--p-primary);
+    color: white;
+    box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.3);
+}
+
+/* Seller Top Nav (Glass) */
+.seller-topnav {
+    margin-left: var(--seller-sidebar-w);
+    padding: 0.75rem 2rem;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--p-border);
+    position: sticky;
+    top: 0;
+    z-index: 1040;
+}
+
+/* Seller Content Area */
+.seller-main {
+    margin-left: var(--seller-sidebar-w);
+    padding: 1.5rem 2rem;
+}
+
+/* Seller Specific Components */
+.seller-card {
+    background: white;
+    border-radius: var(--p-radius-lg);
+    border: 1px solid var(--p-border);
+    padding: 2rem;
+    box-shadow: var(--p-shadow);
+    transition: all 0.3s ease;
+}
+
+.seller-card:hover {
+    box-shadow: var(--p-shadow-lg);
+}
+
+.seller-stat-box {
+    padding: 1.5rem;
+    border-radius: var(--p-radius-md);
+    background: #f8fafc;
+    border: 1px solid var(--p-border);
+}
+
+.seller-btn-primary {
+    background: var(--p-primary);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.seller-btn-primary:hover {
+    background: var(--p-primary-dark);
+    transform: scale(1.02);
+}

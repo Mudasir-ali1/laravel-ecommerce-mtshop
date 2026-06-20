@@ -1,0 +1,116 @@
+/* Auth Premium CSS Overhaul */
+@import url('global-premium.css');
+
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.1), transparent),
+                radial-gradient(circle at bottom left, rgba(14, 165, 233, 0.1), transparent),
+                #f8fafc;
+    padding: 2rem;
+}
+
+.auth-card-premium {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    border-radius: var(--p-radius-lg);
+    padding: 3rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--p-border);
+}
+
+.auth-icon-box {
+    width: 72px;
+    height: 72px;
+    background: linear-gradient(135deg, var(--p-primary), var(--p-secondary));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+}
+
+.auth-title-premium {
+    font-size: 2rem;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: -0.025em;
+    margin-bottom: 0.5rem;
+    color: var(--p-text-main);
+}
+
+.auth-subtitle-premium {
+    text-align: center;
+    color: var(--p-text-muted);
+    margin-bottom: 2.5rem;
+    font-size: 0.875rem;
+}
+
+.auth-input-group {
+    margin-bottom: 1.5rem;
+}
+
+.auth-label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--p-text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 0.875rem 1.25rem;
+    border-radius: 14px;
+    border: 2px solid #e2e8f0;
+    background: #f8fafc;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.auth-input:focus {
+    outline: none;
+    border-color: var(--p-primary);
+    background: white;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+.btn-auth-premium {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 14px;
+    background: var(--p-primary);
+    color: white;
+    border: none;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    margin-top: 1.5rem;
+}
+
+.btn-auth-premium:hover {
+    background: var(--p-primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.4);
+}
+
+.auth-footer-premium {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--p-text-muted);
+}
+
+.auth-footer-premium a {
+    color: var(--p-primary);
+    font-weight: 700;
+    text-decoration: none;
+}
